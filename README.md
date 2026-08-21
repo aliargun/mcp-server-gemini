@@ -1,6 +1,6 @@
 # Gemini MCP Server
 
-[![smithery badge](https://smithery.ai/badge/mcp-server-gemini)](https://smithery.ai/server/mcp-server-gemini)
+[![Listed on Skillselion](https://skillselion.com/badge/mcp/tool/io.github.aliargun/mcp-server-gemini.svg)](https://skillselion.com/mcp/tool/io.github.aliargun/mcp-server-gemini)
 [![npm version](https://img.shields.io/npm/v/mcp-server-gemini)](https://www.npmjs.com/package/mcp-server-gemini)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
 [![TypeScript](https://img.shields.io/badge/TypeScript-5.3-blue)](https://www.typescriptlang.org/)
